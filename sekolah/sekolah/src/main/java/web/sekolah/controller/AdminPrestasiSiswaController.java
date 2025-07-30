@@ -20,7 +20,9 @@ public class AdminPrestasiSiswaController {
     private PrestasiSiswaService prestasiSiswaService;
 
     // ✅ Ganti hardcoded path dengan path relatif
+
     private final String uploadDir = new File("C:/TA-Project/sekolah/sekolah/src/main/resources/static/img/prestasi-siswa/").getAbsolutePath();
+
 
     // Menampilkan semua data
     @GetMapping("/dapres-siswa")

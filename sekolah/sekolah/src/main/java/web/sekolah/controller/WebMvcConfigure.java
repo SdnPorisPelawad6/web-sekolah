@@ -10,22 +10,29 @@ public class WebMvcConfigure implements WebMvcConfigurer {
     public void addResourceHandlers(ResourceHandlerRegistry registry) {
         // Konfigurasi untuk folder guru
         registry.addResourceHandler("/img/guru/**")
+
                 .addResourceLocations("file:C:/TA-Project/sekolah/sekolah/src/main/resources/static/img/guru/")
+
                 .setCachePeriod(0); // Cache di-disable agar gambar langsung terupdate
 
         // Konfigurasi untuk folder ekstrakurikuler
         registry.addResourceHandler("/img/ekstrakurikuler/**")
+
                 .addResourceLocations("file:C:/TA-Project/sekolah/sekolah/src/main/resources/static/img/ekstrakurikuler/")
+
                 .setCachePeriod(0); // Cache di-disable agar gambar langsung terupdate
 
         // Konfigurasi untuk folder berita
         registry.addResourceHandler("/img/berita/**")
+
                 .addResourceLocations("file:C:/TA-Project/sekolah/sekolah/src/main/resources/static/img/berita/")
+
                 .setCachePeriod(0);
 
         // Konfigurasi untuk folder berita
 
         registry.addResourceHandler("/img/prestasi-guru/**")
+
                 .addResourceLocations("file:C:/TA-Project/sekolah/sekolah/src/main/resources/static/img/prestasi-guru/")
                 .setCachePeriod(0);
 
@@ -43,6 +50,7 @@ public class WebMvcConfigure implements WebMvcConfigurer {
 
         registry.addResourceHandler("/img/laporanbuku/**")
                 .addResourceLocations("file:C:/TA-Project/sekolah/sekolah/src/main/resources/static/img/laporanbuku/")
+
                 .setCachePeriod(0);
     }
 }

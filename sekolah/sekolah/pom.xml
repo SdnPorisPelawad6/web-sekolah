@@ -50,7 +50,11 @@
 		<dependency>
 			<groupId>com.mysql</groupId>
 			<artifactId>mysql-connector-j</artifactId>
+<<<<<<< HEAD
 			 <!-- ✅ Tambahkan versi secara eksplisit -->
+=======
+			<version>8.0.33</version> <!-- ✅ Tambahkan versi secara eksplisit -->
+>>>>>>> b549c33ea6cddb5cba49cd967ef357b66717f031
 			<scope>runtime</scope>
 		</dependency>
 		<dependency>

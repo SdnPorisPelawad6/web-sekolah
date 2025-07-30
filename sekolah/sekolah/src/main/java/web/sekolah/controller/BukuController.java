@@ -27,6 +27,7 @@ public class BukuController {
     private BukuService bukuService;
 
     // ✅ Sudah dimodifikasi agar tidak hardcoded ke path lokal
+
     private final String UPLOAD_DIR = Paths.get("C:/TA-Project/sekolah/sekolah/src/main/resources/static/img/buku/").toAbsolutePath().toString();
 
     // Daftar kategori default
