@@ -1,14 +1,136 @@
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ * {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
 }
 
-body, html {
-  height: 100%;
-  background-color: #f0f2f5;
+html, body {
+margin: 0;
+padding: 0;
+font-family: Arial, sans-serif;
+padding-top: 20px; /* Tambahan agar isi tidak tertutup navbar */
 }
+
+.wrapper {
+flex: 1;
+}
+
+/* Navbar */
+.navbar {
+background-color: #708e7a;
+font-family: 'Arial', sans-serif;
+color: white;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 0.5rem 1rem; /* Mengurangi padding */
+position: fixed; /* agar tetap di atas */
+top: 0; /* posisi dari atas */
+left: 0;
+right: 0;
+width: 100%;
+z-index: 1000; /* agar tidak tertutup elemen lain */
+box-shadow: 0 2px 6px rgba(0,0,0,0.2); /* opsional: efek bayangan */
+}
+
+.logo-container {
+ display: flex;
+ align-items: center;
+ gap: 0.5rem;
+ margin-left: 5px; /* Jarak dari tepi kiri */
+ }
+
+ .logo-img {
+ width: 40px;
+ height: 40px;
+ border-radius: 50%;
+ object-fit: cover;
+ }
+
+ .logo-text {
+ font-size: 1.4rem; /* Ukuran yang sedikit lebih besar */
+ font-weight: bold;
+ color: white;
+ white-space: nowrap; /* Memastikan teks tetap satu baris */
+ }
+
+ /* Navigation Links */
+ .nav-links {
+ list-style: none;
+ display: flex;
+ gap: 1rem;
+ }
+
+ .nav-links li:last-child .dropdown-content {
+     right: 0;
+     left: auto;
+ }
+
+ .nav-links a {
+ color: white;
+ text-decoration: none;
+ font-weight: 500;
+ font-size: 14px; /* Ubah ukuran font jadi sedikit lebih besar */
+ }
+
+ .nav-links a:hover {
+ text-decoration: underline;
+ }
+
+ /* Dropdown Styles */
+ .dropdown-content {
+ display: none;
+ position: absolute;
+ background-color: white;
+ box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+ z-index: 999;
+ }
+
+ .dropdown:hover .dropdown-content {
+ display: block;
+ }
+
+ .dropdown-content a {
+ color: #111;
+ padding: 10px 15px;
+ display: block;
+ }
+ .dropdown-content a:hover {
+    background-color: #f0f0f0;
+ }
+
+
+.hamburger span {
+width: 25px;
+height: 3px;
+background-color: white;
+}
+
+.hero {
+background: url('img/Tampilan1.png') center/cover no-repeat;
+height: 400px;
+display: flex;
+justify-content: center;
+align-items: center;
+position: relative;
+overflow: hidden;
+width: 100%; /* Pastikan memenuhi lebar layar */
+transition: background-image 1s ease-in-out; /* Animasi untuk pergantian background */
+}
+
+ .hamburger {
+ display: none;
+ flex-direction: column;
+ gap: 5px;
+ cursor: pointer;
+ }
+
+
+ .hamburger span {
+ width: 25px;
+ height: 3px;
+ background-color: white;
+ }
 
 .login-page {
   display: flex;
@@ -150,8 +272,38 @@ margin-top: 10px;
     height: 100%;
   }
 }
+.nav-links {
+       display: none;
+       flex-direction: column;
+       position: fixed;
+       top: 60px;
+       right: 10px;
+       background-color: #708e7a;
+       padding: 8px 10px;
+       border-radius: 8px;
+       z-index: 9999;
+       width: 100px; /* <= Diperkecil dari 200px */
+       box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+     }
 
-@media (max-width: 768px) {
+     .nav-links li a {
+       font-size: 13px; /* Ukuran teks lebih kecil */
+       padding: 6px 10px; /* Lebih ringkas */
+     }
+.nav-links.active {
+   display: flex;
+}
+.logo-container {
+   margin-left: 10px; /* Sesuaikan lagi untuk tampilan mobile */
+}
+
+.logo-text {
+   font-size: 1rem; /* Ukuran font lebih kecil agar tetap satu baris */
+}
+.hamburger {
+   display: flex;
+}
+
   .login-page {
     flex-direction: column;
   }
